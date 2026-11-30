@@ -6,4 +6,4 @@ Applied AI engineer, founder of [Tychon AI](https://tychonai.com). I direct codi
 
 Earlier work includes a star tracker and a spectrum-monitor classifier sized for an FPGA.
 
-[tychonai.com](https://tychonai.com) · [LinkedIn](https://www.linkedin.com/in/jasonphillip/) · [X](https://x.com/jasonphillip)
+[jasonphillip.com](https://jasonphillip.com) · [tychonai.com](https://tychonai.com) · [LinkedIn](https://www.linkedin.com/in/jasonphillip/) · [X](https://x.com/jasonphillip)
